@@ -1,0 +1,28 @@
+Q1. Explain the use of grid-auto-rows and grid-auto-columns using code examples.
+
+Answer :
+
+Grid-auto-rows : The grid-auto-rows property set sizes of rows in the grid container that are not explicitly defines in grid-template-rows. This property only affects rows. It gives a default value 'auto'.
+
+...CSS...
+
+.grid-container {
+
+      display: grid;
+      grid-auto-rows: 200px ;
+    }
+
+
+Grid-auto-columns :
+
+The grid-auto-columns property set sizes of the columns in the grid container that are not explicitly defines in grid-template-columns. This property only affects columns. It gives a default value 'auto'.
+
+...CSS...
+
+.grid-container {
+
+      display: grid;
+      grid-auto-column: 200px ;
+}
+
+

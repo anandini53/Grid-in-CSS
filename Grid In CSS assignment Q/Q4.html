@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Numbers In container </title>
+
+<style>
+
+    .container {
+
+        display: grid;
+        grid-template-columns: repeat(6 , 150px);
+        grid-template-rows: repeat(2 , 100px);
+        gap: 10px
+        
+    }
+
+    .box {
+        background-color: rgba(192, 186, 186, 0.589);
+        border-radius: 5px;
+        display: flex;
+        align-items: center;
+        justify-content: left;
+        padding-left: 20px;
+        font-size: 25px;
+        font-weight: bold;
+      
+    }
+
+    .box1, .box3, .box5, .box7 {
+          
+        background-color: rgba(0, 0, 0, 0.699);
+        color: white;
+    }
+
+    .box1 {
+        grid-column: 1;
+        grid-row: 2;
+    }
+
+    .box2 {
+        grid-column: 2;
+        grid-row: 2;
+    }
+
+    .box3 {
+        grid-column: 1;
+        grid-row: 1;
+    }
+
+    .box4 {
+        grid-column: 2;
+        grid-row: 1;        
+    }
+
+    .box5 {
+        grid-column: 3;
+        grid-row: 1;
+    }
+
+    .box6 {
+        grid-column: 4;
+        grid-row: 1;
+    }
+
+    .box7 {
+        grid-column: 5;
+        grid-row: 1;
+    }
+
+    .box8 {
+        grid-column: 6;
+        grid-row: 1;
+    }
+
+</style>
+
+</head>
+<body>
+    
+    <div class="container">
+
+        <div class="box box1">1</div>
+        <div class="box box2">2</div>
+        <div class="box box3">3</div>
+        <div class="box box4">4</div>
+        <div class="box box5">5</div>
+        <div class="box box6">6</div>
+        <div class="box box7">7</div>
+        <div class="box box8">8</div>
+ </div>
+
+</body>
+</html>
